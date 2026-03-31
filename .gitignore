@@ -1,0 +1,67 @@
+##############################
+# Node / JavaScript
+##############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+##############################
+# Env files (segredos)
+##############################
+.env
+.env.*
+!.env.example
+
+##############################
+# Build outputs
+##############################
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+
+##############################
+# Cache / tooling
+##############################
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+##############################
+# Logs
+##############################
+logs/
+*.log
+
+##############################
+# OS / Editor
+##############################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+.idea/
+*.iml
+
+##############################
+# Misc
+##############################
+*.tgz
+*.swp
+*.swo
